@@ -87,39 +87,33 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
   </div>
 </div>
 
-  <a href="case-studies/financial-data-product/" style="text-decoration: none; color: inherit; border: 1px solid rgba(148, 163, 184, 0.3); border-top: 4px solid #10b981; border-radius: 10px; padding: 1.5rem; background: var(--md-default-bg-color); display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #10b981; margin-bottom: 0.5rem;">
-        Technical Product Ownership & Governance
-      </div>
-      <h3 style="margin: 0 0 0.75rem 0; font-size: 1.1rem; font-weight: 700;">
-        2. Self-Service Financial Analytics Data Product
-      </h3>
-      <p style="font-size: 0.88rem; line-height: 1.55; opacity: 0.9; margin: 0 0 1.25rem 0;">
-        Defined the product vision, Agile backlog, and dynamic Unity Catalog row-filter and column-masking policies for a certified enterprise financial data product serving FP&A and Corporate Controllers.
-      </p>
+ <div style="border: 1px solid rgba(148, 163, 184, 0.3); border-top: 4px solid #10b981; border-radius: 10px; padding: 1.5rem; background: var(--md-default-bg-color); display: flex; flex-direction: column; justify-content: space-between;">
+  <div>
+    <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #10b981; margin-bottom: 0.5rem;">
+      Technical Product Ownership &amp; Governance
     </div>
-    <div style="font-size: 0.85rem; font-weight: 700; color: #10b981;">
-      Read Blueprint →
-    </div>
-  </a>
+    <h3 style="margin: 0 0 0.75rem 0; font-size: 1.1rem; font-weight: 700;">
+      2. Self-Service Financial Analytics Data Product
+    </h3>
+    <p style="font-size: 0.88rem; line-height: 1.55; opacity: 0.9; margin: 0;">
+      Defined the product vision, Agile backlog, and dynamic Unity Catalog row-filter and column-masking policies for a certified enterprise financial data product serving FP&amp;A and Corporate Controllers.
+    </p>
+  </div>
+</div>
 
-  <a href="case-studies/enterprise-ai-assistant/" style="text-decoration: none; color: inherit; border: 1px solid rgba(148, 163, 184, 0.3); border-top: 4px solid #6366f1; border-radius: 10px; padding: 1.5rem; background: var(--md-default-bg-color); display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #6366f1; margin-bottom: 0.5rem;">
-        Applied AI Architecture & Evaluation
-      </div>
-      <h3 style="margin: 0 0 0.75rem 0; font-size: 1.1rem; font-weight: 700;">
-        3. Enterprise RAG / AI Knowledge Assistant
-      </h3>
-      <p style="font-size: 0.88rem; line-height: 1.55; opacity: 0.9; margin: 0 0 1.25rem 0;">
-        Designed a citation-backed enterprise Retrieval-Augmented Generation (RAG) architecture combining structure-aware chunking, department ACL metadata filtering, and MLflow quality gates.
-      </p>
+<div style="border: 1px solid rgba(148, 163, 184, 0.3); border-top: 4px solid #6366f1; border-radius: 10px; padding: 1.5rem; background: var(--md-default-bg-color); display: flex; flex-direction: column; justify-content: space-between;">
+  <div>
+    <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #6366f1; margin-bottom: 0.5rem;">
+      Applied AI Architecture &amp; Evaluation
     </div>
-    <div style="font-size: 0.85rem; font-weight: 700; color: #6366f1;">
-      Read Blueprint →
-    </div>
-  </a>
+    <h3 style="margin: 0 0 0.75rem 0; font-size: 1.1rem; font-weight: 700;">
+      3. Enterprise RAG / AI Knowledge Assistant
+    </h3>
+    <p style="font-size: 0.88rem; line-height: 1.55; opacity: 0.9; margin: 0;">
+      Designed a citation-backed enterprise Retrieval-Augmented Generation (RAG) architecture combining structure-aware chunking, department ACL metadata filtering, and MLflow quality gates.
+    </p>
+  </div>
+</div>
 
 </div>
 
