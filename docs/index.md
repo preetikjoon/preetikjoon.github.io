@@ -18,21 +18,21 @@ hide:
   <p style="font-size: 0.95rem; color: #cbd5e1; margin: 0 0 1.5rem 0;">
     Enterprise Lakehouse Modernization • Legacy ERP Transformation • Lakehouse Governance & Applied AI
   </p>
-  <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+
+    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
     <a href="assets/resume.pdf" style="background-color: #ffffff; color: #0f172a; padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       Download Resume (PDF)
     </a>
-    <a href="https://github.com" style="background-color: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
+    <a href="https://github.com" target="_blank" style="background-color: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       GitHub Profile
     </a>
-    <a href="https://linkedin.com" style="background-color: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
+    <a href="https://linkedin.com" target="_blank" style="background-color: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       LinkedIn
     </a>
     <a href="mailto:preetikjoon@gmail.com" style="background-color: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       Email Me
     </a>
   </div>
-</div>
 
 ## Executive Summary
 
