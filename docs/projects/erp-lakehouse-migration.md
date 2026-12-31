@@ -1,5 +1,6 @@
 # Legacy ERP to Databricks Lakehouse Migration
-Legacy ERP to Databricks Lakehouse Modernization
+[View Migration & Reconciliation Scripts on GitHub](https://github.com)
+
 
 Role: Technical Product Owner & Lead Data Architect
 Tech Stack: Databricks SQL, PySpark, Unity Catalog, Lakeflow Materialized Views, Python, CDC Replication
