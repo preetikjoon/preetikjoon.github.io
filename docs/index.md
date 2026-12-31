@@ -25,7 +25,7 @@ hide:
     </a><br>
     <a href="https://github.com" target="_blank" style="background-color: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       GitHub Profile
-    </a>
+    </a><br>
     <a href="https://linkedin.com" target="_blank" style="background-color: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       LinkedIn
     </a>
