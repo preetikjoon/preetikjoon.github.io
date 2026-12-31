@@ -30,8 +30,14 @@ P2
 
 3. System Architecture (Solutions Architect Lens)
 
-Show Code
-Download diagram SVG
+flowchart LR
+    A[Legacy ERP Tables & Views] -->|CDC Replication| B[(Bronze: Raw Delta Tables)]
+    B -->|Deduplication & Type Casting| C[(Silver: Cleansed GL & Dimensions)]
+    C -->|Flattened Flexfields & Recursive CTEs| D[(Gold: Lakeflow Materialized Views)]
+    D -->|Unity Catalog Row Filters & SQL UDFs| E[BI Dashboards & AI/BI Genie]
+    F[Python DDL Dependency Parser] -.->|Maps Lineage & Packages| D
+    G[PySpark Reconciliation Harness] -.->|Validates $0.00 Variance| D
+
 
 How Legacy ERP Patterns Were Refactored into Databricks
 
