@@ -9,9 +9,10 @@ Executive Summary
 I bridge enterprise product strategy and hands-on cloud data architecture to transform complex legacy ERP estates into governed, high-performance Databricks Lakehouses. With 15+ years of enterprise data modernization experience across mission-critical federal defense and civilian organizations, I partner with executive sponsors, financial controllers, and engineering teams to turn monolithic databases into trusted, AI-ready data products.
 • Verified Credentials: Databricks Certified Data Engineer Professional • AWS Certified Solutions Architect • Professional Scrum Product Owner (PSPO I) • CompTIA Security+ • M.S. in Computer Science & M.S. in Mathematics
 • Proven Impact: Refactored complex Oracle ERP/EBS reporting ecosystems into automated Bronze/Silver/Gold Medallion pipelines—delivering 65–75% query latency reductions and 100% financial balance audit parity.
-Download Resume (PDF){ .md-button .md-button--primary }
-GitHub Profile{ .md-button }
-LinkedIn{ .md-button }
+[Download Resume (PDF)](assets/resume.pdf){ .md-button .md-button--primary }
+[GitHub Profile](https://github.com){ .md-button }
+[LinkedIn](https://linkedin.com){ .md-button }
+
 
 Featured Case Studies & Product Blueprints
 
