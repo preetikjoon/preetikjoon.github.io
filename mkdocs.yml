@@ -10,6 +10,7 @@ theme:
       accent: deep orange
       toggle:
         icon: material/brightness-7
+        logo: material/layers-triple
         name: Switch to dark mode
     - scheme: slate
       primary: indigo
