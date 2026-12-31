@@ -10,7 +10,7 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
 • Verified Credentials: Databricks Certified Data Engineer Professional • AWS Certified Solutions Architect • Professional Scrum Product Owner (PSPO I) • CompTIA Security+ • M.S. in Computer Science & M.S. in Mathematics
 • Proven Impact: Refactored complex Oracle ERP/EBS reporting ecosystems into automated Bronze/Silver/Gold Medallion pipelines—delivering 65–75% query latency reductions and 100% financial balance audit parity.
 [Download Resume (PDF)](assets/resume.pdf){ .md-button .md-button--primary }
-[GitHub Profile](https://github.com/preetikjoon){ .md-button }
+[GitHub Profile](https://github.com){ .md-button }
 [LinkedIn](https://linkedin.com){ .md-button }
 
 
