@@ -32,9 +32,9 @@ hide:
     <a href="mailto:preetikjoon@gmail.com" style="background-color: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       Email Me
     </a>
-  </div>
+  </div><br>
 
-Executive Summary:<br><br>
+<b>Executive Summary:<b><br>
 
 I bridge enterprise product strategy and hands-on cloud data architecture to transform complex legacy ERP estates into governed, high-performance Databricks Lakehouses. With **15+ years of enterprise data modernization experience** across mission-critical federal defense and civilian organizations, I partner with executive sponsors, financial controllers, and engineering teams to turn monolithic databases into trusted, AI-ready data products.
 
@@ -67,7 +67,7 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
   <span style="background: rgba(100, 116, 139, 0.15); padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">M.S. in Mathematics</span>
 </div>
 
----
+
 
 <b>Featured Case Studies & Product Blueprints<b><br>
 
@@ -126,7 +126,7 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
 
 </div>
 
-<h2>Core Technical & Product Stack</h2>
+<h2><b>Core Technical & Product Stack<b></h2>
 
 <table>
   <thead>
