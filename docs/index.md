@@ -19,7 +19,7 @@ hide:
     Enterprise Lakehouse Modernization • Legacy ERP Transformation • Lakehouse Governance & Applied AI
   </p>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+  <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
     <a href="assets/resume.pdf" style="background-color: #ffffff; color: #0f172a; padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       Download Resume (PDF)
     </a>
