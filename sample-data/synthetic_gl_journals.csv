@@ -1,0 +1,2 @@
+journal_id,ledger_id,account_code,debit,credit
+1001,US_GL,4010,5000.00,0.00

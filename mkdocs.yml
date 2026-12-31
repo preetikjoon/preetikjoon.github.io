@@ -1,0 +1,20 @@
+site_name: Technical Product Owner & Databricks Solutions Architect
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - search.suggest
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - Case Studies & PRDs:
+      - ERP to Databricks Migration: projects/erp-lakehouse-migration.md
+      - Financial Analytics Data Product: projects/financial-data-product.md
+      - Enterprise AI Knowledge Assistant: projects/enterprise-rag-assistant.md
+  - How I Work: how-i-work.md
+  - Resume: resume.md
