@@ -38,3 +38,11 @@
 /* Two marks in the logo slot */
 .brand-marks { display:flex; align-items:center; gap:.45rem; }
 .md-header__button.md-logo .brand-marks svg, .md-nav__button.md-logo .brand-marks svg { width:1.5rem; height:1.5rem; fill:currentColor; }
+
+/* How I Work stages */
+.s4 { --c:#c2410c; }
+.steps { display:flex; flex-direction:column; gap:1rem; margin:1.2rem 0; }
+.step { border:1px solid var(--md-default-fg-color--lightest); border-left:.4rem solid var(--c); border-radius:.8rem; padding:1.1rem 1.3rem; }
+.step small { text-transform:uppercase; letter-spacing:.05em; font-weight:700; font-size:.62rem; color:var(--c); }
+.md-typeset .step h2 { margin:.3rem 0 .6rem; font-size:1.1rem; }
+.md-typeset .step h2::after { display:none; }
