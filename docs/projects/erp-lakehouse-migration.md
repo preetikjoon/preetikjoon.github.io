@@ -1,5 +1,20 @@
-# Legacy ERP to Databricks Lakehouse Migration
-[View Migration & Reconciliation Scripts on GitHub](https://github.com/preetikjoon/preetikjoon.github.io/tree/main/src/01-erp-migration)
+---
+title: ERP to Databricks Lakehouse
+hide:
+  - navigation
+  - toc
+---
+
+<div class="hero" markdown="0">
+  <p class="eyebrow">Architecture &amp; engineering</p>
+  <h1>ERP to Databricks Lakehouse</h1>
+  <p class="pitch">Moving financial and procurement reporting from legacy ERP views to governed Medallion pipelines.</p>
+  <div class="actions">
+    <a class="primary" href="../">← All case studies</a>
+    <a href="../financial-data-product/">Next: Financial Data Product →</a>
+    <a href="https://github.com/preetikjoon/preetikjoon.github.io/tree/main/src/01-erp-migration">View code</a>
+  </div>
+</div>
 
 **Role:** Technical Product Owner & Lead Data Architect  
 **Tech Stack:** Databricks SQL, PySpark, Unity Catalog, Lakeflow Materialized Views, Python, CDC Replication  
