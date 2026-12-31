@@ -1,20 +1,21 @@
 site_name: Preeti Joon | Technical Product Owner & Databricks Solutions Architect
 site_description: Enterprise Data Modernization, Lakehouse Governance & Applied AI Portfolio
-site_url: https://github.io
+site_url: https://preetikjoon.github.io/
 
 theme:
   name: material
+  custom_dir: overrides
   palette:
     - scheme: default
-      primary: indigo
-      accent: deep orange
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         logo: material/layers-triple
         name: Switch to dark mode
     - scheme: slate
-      primary: indigo
-      accent: deep orange
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
