@@ -1,3 +1,10 @@
+---
+hide:
+  - navigation
+  - toc
+  - title
+---
+
 <h1>How I Work: Bridging Product Ownership &amp; Lakehouse Architecture</h1>
 
 <p style="font-size: 1.05rem; line-height: 1.65; margin-bottom: 2rem;">
