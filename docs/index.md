@@ -59,10 +59,10 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
 <b>Verified Credentials & Education<b><br>
 
 <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 2.5rem 0;">
-  <span style="background: rgba(59, 73, 223, 0.12); color: #3b49df; padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">Databricks Certified Data Engineer Professional</span>
-  <span style="background: rgba(59, 73, 223, 0.12); color: #3b49df; padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">AWS Certified Solutions Architect</span>
-  <span style="background: rgba(59, 73, 223, 0.12); color: #3b49df; padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">Professional Scrum Product Owner (PSPO I)</span>
-  <span style="background: rgba(59, 73, 223, 0.12); color: #3b49df; padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">CompTIA Security+</span>
+  <span style="background: rgba(100, 116, 139, 0.15); padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">Databricks Certified Data Engineer Professional</span>
+  <span style="background: rgba(100, 116, 139, 0.15); padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">AWS Certified Solutions Architect</span>
+  <span style="background: rgba(100, 116, 139, 0.15); padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">Professional Scrum Product Owner (PSPO I)</span>
+  <span style="background: rgba(100, 116, 139, 0.15); padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">CompTIA Security+</span>
   <span style="background: rgba(100, 116, 139, 0.15); padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">M.S. in Computer Science</span>
   <span style="background: rgba(100, 116, 139, 0.15); padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">M.S. in Mathematics</span>
 </div>
