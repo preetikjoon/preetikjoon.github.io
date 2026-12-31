@@ -73,22 +73,19 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2.5rem 0;">
 
-  <a href="case-studies/erp-migration/" style="text-decoration: none; color: inherit; border: 1px solid rgba(148, 163, 184, 0.3); border-top: 4px solid #3b49df; border-radius: 10px; padding: 1.5rem; background: var(--md-default-bg-color); display: flex; flex-direction: column; justify-content: space-between;">
-    <div>
-      <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #3b49df; margin-bottom: 0.5rem;">
-        Solutions Architecture & Medallion Engineering
-      </div>
-      <h3 style="margin: 0 0 0.75rem 0; font-size: 1.1rem; font-weight: 700;">
-        1. Legacy ERP to Databricks Lakehouse Modernization
-      </h3>
-      <p style="font-size: 0.88rem; line-height: 1.55; opacity: 0.9; margin: 0 0 1.25rem 0;">
-        Deconstructed tightly coupled General Ledger (GL), Accounts Payable (AP), and Procure-to-Pay (P2P) legacy views into tuned Databricks Delta tables with Liquid Clustering, AQE, and automated Python/Spark balance parity checks—cutting report execution times by <strong>65–75%</strong>.
-      </p>
+<div style="border: 1px solid rgba(148, 163, 184, 0.3); border-top: 4px solid #3b49df; border-radius: 10px; padding: 1.5rem; background: var(--md-default-bg-color); display: flex; flex-direction: column; justify-content: space-between;">
+  <div>
+    <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #3b49df; margin-bottom: 0.5rem;">
+      Solutions Architecture &amp; Medallion Engineering
     </div>
-    <div style="font-size: 0.85rem; font-weight: 700; color: #3b49df;">
-      Read Blueprint →
-    </div>
-  </a>
+    <h3 style="margin: 0 0 0.75rem 0; font-size: 1.1rem; font-weight: 700;">
+      1. Legacy ERP to Databricks Lakehouse Modernization
+    </h3>
+    <p style="font-size: 0.88rem; line-height: 1.55; opacity: 0.9; margin: 0;">
+      Deconstructed tightly coupled General Ledger (GL), Accounts Payable (AP), and Procure-to-Pay (P2P) legacy views into tuned Databricks Delta tables with Liquid Clustering, AQE, and automated Python/Spark balance parity checks—cutting report execution times by <strong>65–75%</strong>.
+    </p>
+  </div>
+</div>
 
   <a href="case-studies/financial-data-product/" style="text-decoration: none; color: inherit; border: 1px solid rgba(148, 163, 184, 0.3); border-top: 4px solid #10b981; border-radius: 10px; padding: 1.5rem; background: var(--md-default-bg-color); display: flex; flex-direction: column; justify-content: space-between;">
     <div>
