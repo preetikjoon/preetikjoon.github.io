@@ -36,16 +36,16 @@ Featured Case Studies & Product Blueprints
 Core Technical & Product Stack
 
 
-Domain	Capabilities & Technologies
-Lakehouse & Cloud Architecture
-	Databricks (PySpark, Spark SQL, Delta Lake, Lakeflow Materialized Views), Liquid Clustering, Z-Ordering, AWS (S3, Glue, EMR, Athena, Redshift, Lambda, IAM)
-Product Ownership & Agile Delivery
+Domain	Capabilities & Technologies<br>
+Lakehouse & Cloud Architecture<br>
+	Databricks (PySpark, Spark SQL, Delta Lake, Lakeflow Materialized Views), Liquid Clustering, Z-Ordering, AWS (S3, Glue, EMR, Athena, Redshift, Lambda, IAM)<br>
+Product Ownership & Agile Delivery<br>
 	Product Backlog Management (PSPO I), PRDs, Stakeholder Alignment, Databricks Asset Bundles (DABs), Git, CI/CD
-Performance & Pipeline Engineering
+Performance & Pipeline Engineering<br>
 	Distributed ETL/ELT, Adaptive Query Execution (AQE), Broadcast Hash Joins, Data Skew Remediation, File Compaction (OPTIMIZE)
-Enterprise ERP & Semantic Modeling
-	Oracle ERP / E-Business Suite (EBS) R12, Financial & Procurement Domains (GL, AP, P2P), Oracle 19c, PL/SQL, ODI, OBIEE, Dimensional & Data Vault Modeling
-Governance, Security & Audit
-	Unity Catalog (Row Filters, Column Masking, Lineage), Automated Data Reconciliation, Financial Parity Validation, Federal Compliance (DATA Act), RBAC / SSO
+Enterprise ERP & Semantic Modeling<br>
+	Oracle ERP / E-Business Suite (EBS) R12, Financial & Procurement Domains (GL, AP, P2P), Oracle 19c, PL/SQL, ODI, OBIEE, Dimensional & Data Vault Modeling<br>
+Governance, Security & Audit<br>
+	Unity Catalog (Row Filters, Column Masking, Lineage), Automated Data Reconciliation, Financial Parity Validation, Federal Compliance (DATA Act), RBAC / SSO<br>
 
 Core Technical & Product StackExport to Sheets
