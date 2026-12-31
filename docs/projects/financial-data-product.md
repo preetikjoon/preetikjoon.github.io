@@ -32,8 +32,15 @@ Key Product & Architectural Trade-Offs
 
 3. Data Product & Governance Architecture
 
-Show Code
-Download diagram SVG
+flowchart TD
+    A[(Silver: Cleansed Ledger & Cost Centers)] --> B[Quality & Schema Contract Checks]
+    B -->|Pass| C[(Gold: Certified Financial Data Product)]
+    B -->|Fail| D[Quarantine & PO/Engineering Alert]
+    C --> E{Unity Catalog Policy Engine}
+    E -->|Row Filter: Region = User_Region| F[Regional FP&A Analyst]
+    E -->|Column Mask: Hide Sensitive Comp| G[Department Manager]
+    E -->|Full Unmasked Access| H[Corporate Controller]
+
 
 4. Measurable Business & Product Outcomes
 
