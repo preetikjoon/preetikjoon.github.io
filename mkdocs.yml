@@ -4,47 +4,29 @@ site_url: https://github.io
 
 theme:
   name: material
-  icon:
-    logo: material/layers-triple
-  font:
-    text: Plus Jakarta Sans
-    code: JetBrains Mono
   palette:
     - scheme: default
-      primary: blue grey
-      accent: teal
+      primary: indigo
+      accent: deep orange
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - scheme: slate
-      primary: blue grey
-      accent: teal
+      primary: indigo
+      accent: deep orange
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
   features:
     - navigation.tabs
-    - navigation.tabs.sticky
     - navigation.top
     - navigation.indexes
     - search.suggest
     - content.code.copy
-
+    
 extra_css:
   - stylesheets/extra.css
-
-extra:
-  social:
-    - icon: fontawesome/brands/linkedin
-      link: https://linkedin.com
-      name: LinkedIn
-    - icon: fontawesome/brands/github
-      link: https://github.com
-      name: GitHub
-    - icon: material/email
-      link: mailto:your.email@example.com
-      name: Email
-
+  
 markdown_extensions:
   - attr_list
   - md_in_html
@@ -63,9 +45,10 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Case Studies & PRDs:
-      - projects/index.md
+      - projects/index.md  
       - ERP to Databricks Migration: projects/erp-lakehouse-migration.md
       - Financial Analytics Data Product: projects/financial-data-product.md
       - Enterprise AI Knowledge Assistant: projects/enterprise-rag-assistant.md
   - How I Work: how-i-work.md
   - Resume: resume.md
+this is mkdocks file
