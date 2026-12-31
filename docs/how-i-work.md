@@ -6,7 +6,6 @@ hide:
 ---
 
 <div class="hero" markdown="0">
-  <p class="eyebrow">How I work</p>
   <h1>From business need to trusted platform</h1>
   <p class="pitch">In enterprise data and AI initiatives, projects rarely fail because of syntax—they fail when business requirements, governance rules, and technical architecture are disconnected. My operating model unites Technical Product Ownership with Solutions Architecture across four stages.</p>
 </div>
