@@ -1,4 +1,19 @@
-Self-Service Financial Analytics Data Product
+---
+title: Financial Analytics Data Product
+hide:
+  - navigation
+  - toc
+---
+
+<div class="hero" markdown="0">
+  <p class="eyebrow">Product ownership &amp; governance</p>
+  <h1>Financial Analytics Data Product</h1>
+  <p class="pitch">A certified, self-service data product for finance teams.</p>
+  <div class="actions">
+    <a class="primary" href="../">← All case studies</a>
+    <a href="../enterprise-rag-assistant/">Next: Knowledge Assistant →</a>
+  </div>
+</div>
 
 **Role:** Technical Product Owner & Data Governance Lead  
 **Tech Stack:** Databricks Unity Catalog, Databricks SQL, Delta Lake, Python, AI/BI Dashboards  
