@@ -1,0 +1,16 @@
+.hero-banner {
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 60%, #4338ca 100%);
+  color: #ffffff;
+  padding: 2.2rem 2rem;
+  border-radius: 12px;
+  margin-bottom: 1.8rem;
+}
+.hero-banner h1, .hero-banner p { color: #ffffff !important; margin-top: 0; }
+.md-typeset .grid.cards > ul > li {
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
