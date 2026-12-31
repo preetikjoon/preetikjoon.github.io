@@ -6,7 +6,6 @@ hide:
 ---
 
 <div class="hero" markdown="0">
-  <p class="eyebrow">Case studies and PRDs</p>
   <h1>Selected work</h1>
   <p class="pitch">The business problem, the product requirements, the architecture and the trade-offs behind each project.</p>
 </div>
