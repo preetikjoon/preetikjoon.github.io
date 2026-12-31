@@ -1,17 +1,39 @@
-site_name: Technical Product Owner & Databricks Solutions Architect
+site_name: Preeti Joon | Technical Product Owner & Databricks Solutions Architect
+site_description: Enterprise Data Modernization, Lakehouse Governance & Applied AI Portfolio
+site_url: https://github.io
+
 theme:
   name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
   features:
     - navigation.tabs
+    - navigation.top
     - search.suggest
+    - content.code.copy
+
 markdown_extensions:
   - attr_list
+  - admonition
+  - pymdownx.details
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
   - tables
+
 nav:
   - Home: index.md
   - Case Studies & PRDs:
