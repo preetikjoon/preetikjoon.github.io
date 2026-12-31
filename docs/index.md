@@ -34,7 +34,7 @@ hide:
     </a>
   </div>
 
-## Executive Summary
+Executive Summary:<br><br>
 
 I bridge enterprise product strategy and hands-on cloud data architecture to transform complex legacy ERP estates into governed, high-performance Databricks Lakehouses. With **15+ years of enterprise data modernization experience** across mission-critical federal defense and civilian organizations, I partner with executive sponsors, financial controllers, and engineering teams to turn monolithic databases into trusted, AI-ready data products.
 
@@ -56,7 +56,7 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
   </div>
 </div>
 
-### Verified Credentials & Education
+<b>Verified Credentials & Education<b>
 
 <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 2.5rem 0;">
   <span style="background: rgba(59, 73, 223, 0.12); color: #3b49df; padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">Databricks Certified Data Engineer Professional</span>
