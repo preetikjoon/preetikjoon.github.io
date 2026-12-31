@@ -56,7 +56,7 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
   </div>
 </div>
 
-<b>Verified Credentials & Education<b>
+<b>Verified Credentials & Education<b><br>
 
 <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 2.5rem 0;">
   <span style="background: rgba(59, 73, 223, 0.12); color: #3b49df; padding: 0.4rem 0.85rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;">Databricks Certified Data Engineer Professional</span>
@@ -69,7 +69,7 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
 
 ---
 
-## Featured Case Studies & Product Blueprints
+<b>Featured Case Studies & Product Blueprints<b><br>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2.5rem 0;">
 
@@ -126,14 +126,50 @@ I bridge enterprise product strategy and hands-on cloud data architecture to tra
 
 </div>
 
----
+<h2>Core Technical & Product Stack</h2>
 
-## Core Technical & Product Stack
-
-| Domain | Capabilities & Technologies |
-| :--- | :--- |
-| **Lakehouse & Cloud Architecture** | Databricks (PySpark, Spark SQL, Delta Lake, Lakeflow Materialized Views), Liquid Clustering, Z-Ordering, AWS (S3, Glue, EMR, Athena, Redshift, Lambda, IAM) |
-| **Product Ownership & Agile Delivery** | Product Backlog Management (PSPO I), PRDs, Stakeholder Alignment, Databricks Asset Bundles (DABs), Git, CI/CD |
-| **Performance & Pipeline Engineering** | Distributed ETL/ELT, Adaptive Query Execution (AQE), Broadcast Hash Joins, Data Skew Remediation, File Compaction (`OPTIMIZE`) |
-| **Enterprise ERP & Semantic Modeling** | Oracle ERP / E-Business Suite (EBS) R12, Financial & Procurement Domains (GL, AP, P2P), Oracle 19c, PL/SQL, ODI, OBIEE, Dimensional & Data Vault Modeling |
-| **Governance, Security & Audit** | Unity Catalog (Row Filters, Column Masking, Lineage), Automated Data Reconciliation, Financial Parity Validation, Federal Compliance (DATA Act), RBAC / SSO |
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left;">Domain</th>
+      <th style="text-align: left;">Capabilities & Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Lakehouse & Cloud Architecture</strong></td>
+      <td>
+        <b>Databricks:</b> PySpark, Spark SQL, Delta Lake, Lakeflow Materialized Views, Liquid Clustering, Z-Ordering<br>
+        <b>AWS:</b> S3, Glue, EMR, Athena, Redshift, Lambda, IAM
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Product Ownership & Agile Delivery</strong></td>
+      <td>
+        Product Backlog Management (PSPO I), PRDs, Stakeholder Alignment<br>
+        Databricks Asset Bundles (DABs), Git, CI/CD
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Performance & Pipeline Engineering</strong></td>
+      <td>
+        Distributed ETL/ELT, Adaptive Query Execution (AQE), Broadcast Hash Joins<br>
+        Data Skew Remediation, File Compaction (<code>OPTIMIZE</code>)
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Enterprise ERP & Semantic Modeling</strong></td>
+      <td>
+        Oracle ERP / E-Business Suite (EBS) R12, Financial & Procurement Domains (GL, AP, P2P)<br>
+        Oracle 19c, PL/SQL, ODI, OBIEE, Dimensional & Data Vault Modeling
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Governance, Security & Audit</strong></td>
+      <td>
+        Unity Catalog (Row Filters, Column Masking, Lineage)<br>
+        Automated Data Reconciliation, Financial Parity Validation, Federal Compliance (DATA Act), RBAC / SSO
+      </td>
+    </tr>
+  </tbody>
+</table>
