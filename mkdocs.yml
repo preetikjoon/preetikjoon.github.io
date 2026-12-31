@@ -45,7 +45,7 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Case Studies & PRDs:
-      - projects/index.md  
+      - docs/index.md  
       - ERP to Databricks Migration: projects/erp-lakehouse-migration.md
       - Financial Analytics Data Product: projects/financial-data-product.md
       - Enterprise AI Knowledge Assistant: projects/enterprise-rag-assistant.md
