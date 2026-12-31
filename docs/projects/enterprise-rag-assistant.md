@@ -1,4 +1,19 @@
-Enterprise RAG / AI Knowledge Assistant
+---
+title: Enterprise RAG/Knowledge Assistant
+hide:
+  - navigation
+  - toc
+---
+
+<div class="hero" markdown="0">
+  <p class="eyebrow">Applied AI</p>
+  <h1>Enterprise Knowledge Assistant</h1>
+  <p class="pitch">Citation-backed retrieval-augmented generation for internal documentation.</p>
+  <div class="actions">
+    <a class="primary" href="../">← All case studies</a>
+    <a href="../erp-lakehouse-migration/">Next: ERP Migration →</a>
+  </div>
+</div>
 
 **Role:** Technical AI Product Owner & Solutions Architect  
 **Tech Stack:** Databricks Vector Search, Python, PyTorch, Foundation Model APIs, Unity Catalog, MLflow  
