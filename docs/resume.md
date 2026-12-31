@@ -6,7 +6,6 @@ hide:
 ---
 
 <div class="hero" markdown="0">
-  <p class="eyebrow">Resume</p>
   <h1>Preeti Joon</h1>
   <p class="role">Technical Product Owner (PSPO) &amp; Databricks Solutions Architect</p>
   <p class="pitch">15+ years of enterprise data modernization across federal defense and civilian organizations.</p>
