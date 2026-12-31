@@ -1,16 +1,14 @@
-# Welcome
-
-Technical Product Owner & Databricks Solutions Architect Portfolio.
 Preeti Joon
 
-Technical Product Owner & Databricks Solutions Architect
-Enterprise Data Modernization • Lakehouse Governance • Applied AI
+Technical Product Owner (PSPO) & Databricks Solutions Architect
+Enterprise Lakehouse Modernization • Legacy ERP Transformation • Lakehouse Governance & Applied AI
+Virginia Area • preetikjoon@gmail.com • LinkedIn
 
 Executive Summary
 
-I bridge enterprise product strategy and hands-on data architecture to turn legacy ERP and business intelligence estates into governed, AI-ready Databricks Lakehouses. With 10+ years of enterprise ERP/BI data architecture experience and a Databricks Certified Data Engineer Professional credential, I lead cross-functional teams from discovery and PRD definition through Medallion implementation, Unity Catalog governance, and production cutover.
-• Core Focus: Legacy ERP/Oracle-to-Databricks migrations, semantic data products, fine-grained data governance, and enterprise RAG/LLM workflows.
-• Product & Delivery Approach: Translating complex business and compliance requirements into prioritized Agile backlogs, measurable KPIs, and cost-optimized cloud architectures.
+I bridge enterprise product strategy and hands-on cloud data architecture to transform complex legacy ERP estates into governed, high-performance Databricks Lakehouses. With 15+ years of enterprise data modernization experience across mission-critical federal defense and civilian organizations, I partner with executive sponsors, financial controllers, and engineering teams to turn monolithic databases into trusted, AI-ready data products.
+• Verified Credentials: Databricks Certified Data Engineer Professional • AWS Certified Solutions Architect • Professional Scrum Product Owner (PSPO I) • CompTIA Security+ • M.S. in Computer Science & M.S. in Mathematics
+• Proven Impact: Refactored complex Oracle ERP/EBS reporting ecosystems into automated Bronze/Silver/Gold Medallion pipelines—delivering 65–75% query latency reductions and 100% financial balance audit parity.
 Download Resume (PDF){ .md-button .md-button--primary }
 GitHub Profile{ .md-button }
 LinkedIn{ .md-button }
@@ -20,32 +18,32 @@ Featured Case Studies & Product Blueprints
 
 1. Legacy ERP to Databricks Lakehouse Modernization
 
-• Focus: Solutions Architecture & Automated SQL Refactoring
-• Summary: Architected a Bronze/Silver/Gold Medallion pipeline replacing tightly coupled legacy General Ledger views with Lakeflow Materialized Views, cutting report latency from 12 minutes to 6.5 seconds.
+• Focus: Solutions Architecture, Medallion Engineering & Automated Reconciliation
+• Impact: Deconstructed tightly coupled General Ledger (GL), Accounts Payable (AP), and Procure-to-Pay (P2P) legacy views into tuned Databricks Delta tables with Liquid Clustering, AQE, and automated Python/Spark balance parity checks—cutting report execution times by 65–75%.
 
 2. Self-Service Financial Analytics Data Product
 
-• Focus: Technical Product Ownership, PRDs & Unity Catalog Governance
-• Summary: Defined the product vision, user stories, and row/column security policies for a governed enterprise financial data product serving Controllers and FP&A teams.
+• Focus: Technical Product Ownership (PSPO), PRDs & Unity Catalog Governance
+• Impact: Defined the product vision, Agile backlog, and dynamic Unity Catalog row-filter and column-masking policies for a certified enterprise financial data product serving FP&A and Corporate Controllers.
 
 3. Enterprise RAG / AI Knowledge Assistant
 
-• Focus: Applied AI Architecture, Vector Search & Evaluation
-• Summary: Designed an enterprise retrieval-augmented generation (RAG) architecture balancing chunking strategies, retrieval accuracy, and query latency for internal policy and technical documentation.
+• Focus: Applied AI Architecture, Hybrid Vector Search & Evaluation
+• Impact: Designed a citation-backed enterprise Retrieval-Augmented Generation (RAG) architecture combining structure-aware chunking, department ACL metadata filtering, and MLflow quality gates.
 
-Technical Stack & Credentials
+Core Technical & Product Stack
 
 
-Domain	Technologies & Standards
-Lakehouse & Data Engineering
-	Databricks (SQL, PySpark, Lakeflow Materialized Views, Delta Lake), Python, SQL
-Governance & Security
-	Unity Catalog (Row Filters, Column Masking, Lineage), Role-Based Access Control (RBAC)
-Enterprise BI & ERP
-	Oracle E-Business Suite (EBS), Oracle Analytics Server (OAS), Semantic Layer Modeling
-AI & Applied ML
-	PyTorch, Vector Search (pgvector / Databricks Vector Search), LLM Orchestration
-Product & Agile Delivery
-	Product Requirements Documents (PRDs), Backlog Prioritization, Architecture Review Boards
+Domain	Capabilities & Technologies
+Lakehouse & Cloud Architecture
+	Databricks (PySpark, Spark SQL, Delta Lake, Lakeflow Materialized Views), Liquid Clustering, Z-Ordering, AWS (S3, Glue, EMR, Athena, Redshift, Lambda, IAM)
+Product Ownership & Agile Delivery
+	Product Backlog Management (PSPO I), PRDs, Stakeholder Alignment, Databricks Asset Bundles (DABs), Git, CI/CD
+Performance & Pipeline Engineering
+	Distributed ETL/ELT, Adaptive Query Execution (AQE), Broadcast Hash Joins, Data Skew Remediation, File Compaction (OPTIMIZE)
+Enterprise ERP & Semantic Modeling
+	Oracle ERP / E-Business Suite (EBS) R12, Financial & Procurement Domains (GL, AP, P2P), Oracle 19c, PL/SQL, ODI, OBIEE, Dimensional & Data Vault Modeling
+Governance, Security & Audit
+	Unity Catalog (Row Filters, Column Masking, Lineage), Automated Data Reconciliation, Financial Parity Validation, Federal Compliance (DATA Act), RBAC / SSO
 
-Technical Stack & CredentialsExport to Sheets
+Core Technical & Product StackExport to Sheets
