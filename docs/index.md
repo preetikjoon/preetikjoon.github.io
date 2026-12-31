@@ -22,7 +22,7 @@ hide:
   <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
     <a href="assets/resume.pdf" style="background-color: #ffffff; color: #0f172a; padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       Download Resume (PDF)
-    </a></br>
+    </a><br>
     <a href="https://github.com" target="_blank" style="background-color: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; display: inline-block;">
       GitHub Profile
     </a>
